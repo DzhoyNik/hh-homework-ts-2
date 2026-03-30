@@ -58,3 +58,20 @@ const isErrorNotification = (n: Notify): n is ErrorNotification => {
 const getUnread = (notifications: TrackedNotification[]): TrackedNotification[] => {
     return notifications.filter( notification => notification.readAt === undefined )
 }
+
+export {
+    renderNotification,
+    isErrorNotification,
+    getUnread,
+    NOTIFICATION_CONFIG
+}
+
+export type {
+    Notify,
+    SuccessNotification,
+    WarningNotification,
+    ErrorNotification,
+    NotificationPreview,
+    NotificationWithoutMeta,
+    TrackedNotification
+}

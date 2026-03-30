@@ -22,8 +22,8 @@ const run = async (): Promise<void> => {
     })
 
     const formats = DomShot.getSupportedFormates()
+    
     console.log(formats);
-
     console.log(DomShot.version)
 }
 

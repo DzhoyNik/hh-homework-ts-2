@@ -46,3 +46,19 @@ const GENRE_EMOJI: Record<Genre, string> = {
     horror: '👻',
     'sci-fi': '🚀'
 }
+
+export {
+    GENRE,
+    GENRE_EMOJI,
+    filterByGenre,
+    sortMovies,
+    toCard
+}
+
+export type {
+    Genre,
+    Movie,
+    SortBy,
+    MovieCard,
+    MovieFull
+}
