@@ -1,0 +1,16 @@
+{
+  "name": "ts-2",
+  "version": "1.0.0",
+  "description": "https://www.typescriptlang.org/play/?ssl=14&ssc=8&pln=15&pc=19#code/PQKgUABBAsELQQAoEsDGBrS8491gRgJ4QCCAdgC4AWA9mcQGICuEAFAAICGlAZkwJQQAxAFNOAZ2JCmZZHWH4myADYU4yMmCxCdEAIpMR4inM1YAkgFsADspGWRlCNRERFKtRogADFBgA8ACoANBAA0gB83hAA5o4iAE5oEADuyNQ0TBQQTOIaMRDpAHRaUADCdMYJTKgU4hCczoTWrkQQ1mjo+c5UruIi2TQ87Qk0LQkmRj5h0Tyjlj6B3qUQDDQJECIAHpw2dgBcK97HdVgaFIk8nKiugTQAJjQQAN5YUCYUBxBV+W8Q90ZUElrCY6PtvhQkmQYn9UDQ9gMRPdwfgaDQ7NwsABfFYUZq3B40RAJEQAN2QIhSEAAvBAALKEPzoIKE0IAcg+djZEAAPhA2XCERd7myIis4WRjM5CeC7o9iWSKVTaa8oGrnOkvmyyhiyBBRvC2cE-lBBbZEciIFdlP1jVAcVBjsssBEIAA1JUQeQAcXSAAkmPhwVQKBRrOJ9sBgHVUFQigArcRFdYxYDQMAgYBaUAQAD6+YLhYLEAAmpkNhUARA-YlXEX6-mIJmtHiWvTGZ0gqEwpsthcyPd6ugRIQhhBAq6VVgANqIQp6sIAXVls8XYCxEGzIDzDaL46M2TKEimu73zeQNnW2VbrmeEAAogBHJicZShe9bFq1CAbubw-nsDecCxq+djQkYwBZCo4hsi2+IQKgx71LS05YB+X4UP4T4vsoWGfiItRIgAjKEDJMiyjzspyIiihEER2g++G1Fhz6vnhGFIgATKRHYBHKNBUZqNG8vyZp2MKtH0VgUYQIB4hwNsGEKQkowJFgZGdvxgmfMJfICvC5oSSJbIaKSr7ICKUlrmA5yXNcBKPC8WDUeCPzQlgALiECyAgqYrmQr8poGeJSIomiurrlotkJFcNyMRx9xEU57xCf5UIwjiNmUHZcXoQRwqcclGo6WlgUIcFFpheiYiaJlOanoWqxMBMvQbAAyhc4Y7g1uZNlmoAuhAbVUJwJIQKOzXfOiUGVMGobhpG0ZeXGibJgkqbQMA3DiCkiSDR6lJTcoM2SnNYYRlGMYrUmKZpsA4jTaCkqDXS6yuGUI3KGBcQRhAIbnYtV0Jjd60ZlmQA",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}
